@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Instagram, Facebook, Mail, ArrowUpRight, Cpu, Globe } from 'lucide-react';
+import { Github, Linkedin, Instagram, Facebook, Mail, Phone, MessageCircle, ArrowUpRight, Cpu, Globe } from 'lucide-react';
 
 const Footer: React.FC = () => {
   const [time, setTime] = useState(new Date().toLocaleTimeString());
@@ -203,9 +203,10 @@ const Footer: React.FC = () => {
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
-                className="text-sm text-neutral-400 hover:text-red-500 transition-colors font-medium"
+                className="flex items-center gap-2 text-sm text-neutral-400 hover:text-red-500 transition-colors font-medium"
               >
-                awsiirajpoot9@gmail.com
+                <Mail size={16} className="text-neutral-400 group-hover:text-red-500 transition-colors" />
+                Email
               </motion.a>
               <motion.a
                 href="tel:+923061247986"
@@ -213,8 +214,9 @@ const Footer: React.FC = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.1 }}
-                className="text-sm text-neutral-400 hover:text-red-500 transition-colors font-medium"
+                className="flex items-center gap-2 text-sm text-neutral-400 hover:text-red-500 transition-colors font-medium"
               >
+                <Phone size={16} className="text-neutral-400 group-hover:text-red-500 transition-colors" />
                 +92 306 1247986
               </motion.a>
               <motion.a
@@ -225,8 +227,9 @@ const Footer: React.FC = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.2 }}
-                className="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg transition-all duration-300 hover:scale-105 text-sm"
+                className="flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg transition-all duration-300 hover:scale-105 text-sm"
               >
+                <MessageCircle size={16} className="text-white" />
                 WhatsApp
               </motion.a>
             </div>
